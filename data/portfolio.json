@@ -1,8 +1,386 @@
 {
   "schema": 1,
   "code": "00406A",
-  "checkedAt": "2026-12-03T06:55:46+08:00",
+  "checkedAt": "2026-12-04T10:10:07+08:00",
   "latest": {
+    "date": "2026-12-03",
+    "stocks": [
+      {
+        "code": "2330",
+        "name": "台灣積體電路製造",
+        "shares": 7804000,
+        "weight": 9.3
+      },
+      {
+        "code": "2383",
+        "name": "台光電子材料",
+        "shares": 3230000,
+        "weight": 7.66
+      },
+      {
+        "code": "2454",
+        "name": "聯發科技",
+        "shares": 3263000,
+        "weight": 6.73
+      },
+      {
+        "code": "3017",
+        "name": "奇鋐科技",
+        "shares": 3942000,
+        "weight": 6.2
+      },
+      {
+        "code": "3653",
+        "name": "健策精密工業",
+        "shares": 1557000,
+        "weight": 4.35
+      },
+      {
+        "code": "6223",
+        "name": "旺矽科技",
+        "shares": 1460000,
+        "weight": 3.81
+      },
+      {
+        "code": "3711",
+        "name": "日月光投資控股",
+        "shares": 10787000,
+        "weight": 3.27
+      },
+      {
+        "code": "2345",
+        "name": "智邦科技",
+        "shares": 3617000,
+        "weight": 3.21
+      },
+      {
+        "code": "3037",
+        "name": "欣興電子",
+        "shares": 7215000,
+        "weight": 3.08
+      },
+      {
+        "code": "1303",
+        "name": "南亞塑膠工業",
+        "shares": 21028000,
+        "weight": 2.98
+      },
+      {
+        "code": "2368",
+        "name": "金像電子",
+        "shares": 5013000,
+        "weight": 2.48
+      },
+      {
+        "code": "2308",
+        "name": "台達電子工業",
+        "shares": 3823000,
+        "weight": 2.44
+      },
+      {
+        "code": "3443",
+        "name": "創意電子",
+        "shares": 684000,
+        "weight": 2.34
+      },
+      {
+        "code": "3665",
+        "name": "貿聯控股",
+        "shares": 2455800,
+        "weight": 2.27
+      },
+      {
+        "code": "2059",
+        "name": "川湖科技",
+        "shares": 425000,
+        "weight": 1.69
+      },
+      {
+        "code": "2303",
+        "name": "聯華電子",
+        "shares": 26068000,
+        "weight": 1.27
+      },
+      {
+        "code": "6669",
+        "name": "緯穎科技服務",
+        "shares": 1371711,
+        "weight": 1.16
+      },
+      {
+        "code": "4958",
+        "name": "臻鼎科技控股",
+        "shares": 5179000,
+        "weight": 1.14
+      },
+      {
+        "code": "3008",
+        "name": "大立光電",
+        "shares": 425000,
+        "weight": 1.02
+      },
+      {
+        "code": "2882",
+        "name": "國泰金融控股",
+        "shares": 16906000,
+        "weight": 0.88
+      },
+      {
+        "code": "3105",
+        "name": "穩懋半導體",
+        "shares": 2766000,
+        "weight": 0.87
+      },
+      {
+        "code": "6805",
+        "name": "富世達股份有限公司",
+        "shares": 786000,
+        "weight": 0.79
+      },
+      {
+        "code": "8996",
+        "name": "高力熱處理工業",
+        "shares": 1109000,
+        "weight": 0.77
+      },
+      {
+        "code": "1815",
+        "name": "富喬工業",
+        "shares": 11000000,
+        "weight": 0.75
+      },
+      {
+        "code": "1560",
+        "name": "中國砂輪企業",
+        "shares": 1888000,
+        "weight": 0.74
+      },
+      {
+        "code": "3661",
+        "name": "世芯電子",
+        "shares": 320000,
+        "weight": 0.69
+      },
+      {
+        "code": "6446",
+        "name": "藥華醫藥",
+        "shares": 1016000,
+        "weight": 0.68
+      },
+      {
+        "code": "1326",
+        "name": "台灣化學纖維",
+        "shares": 18900000,
+        "weight": 0.64
+      },
+      {
+        "code": "4938",
+        "name": "和碩聯合科技",
+        "shares": 13800000,
+        "weight": 0.62
+      },
+      {
+        "code": "2886",
+        "name": "兆豐金融控股",
+        "shares": 23630000,
+        "weight": 0.59
+      },
+      {
+        "code": "3264",
+        "name": "欣銓科技",
+        "shares": 6181000,
+        "weight": 0.58
+      },
+      {
+        "code": "2885",
+        "name": "元大金融控股",
+        "shares": 16656000,
+        "weight": 0.57
+      },
+      {
+        "code": "6715",
+        "name": "嘉基科技",
+        "shares": 3230000,
+        "weight": 0.54
+      },
+      {
+        "code": "6213",
+        "name": "聯茂電子",
+        "shares": 1821000,
+        "weight": 0.53
+      },
+      {
+        "code": "8046",
+        "name": "南亞電路板",
+        "shares": 1300000,
+        "weight": 0.53
+      },
+      {
+        "code": "1519",
+        "name": "華城電機",
+        "shares": 1752000,
+        "weight": 0.51
+      },
+      {
+        "code": "3167",
+        "name": "大量科技",
+        "shares": 1330000,
+        "weight": 0.51
+      },
+      {
+        "code": "2887",
+        "name": "台新新光金融控股股份有限公司",
+        "shares": 28760000,
+        "weight": 0.5
+      },
+      {
+        "code": "3231",
+        "name": "緯創資通",
+        "shares": 5800000,
+        "weight": 0.5
+      },
+      {
+        "code": "2881",
+        "name": "富邦金融控股",
+        "shares": 6200000,
+        "weight": 0.44
+      },
+      {
+        "code": "6510",
+        "name": "中華精測科技",
+        "shares": 275000,
+        "weight": 0.4
+      },
+      {
+        "code": "6274",
+        "name": "台燿科技",
+        "shares": 852000,
+        "weight": 0.38
+      },
+      {
+        "code": "3189",
+        "name": "景碩科技",
+        "shares": 1136000,
+        "weight": 0.36
+      },
+      {
+        "code": "5274",
+        "name": "信驊科技",
+        "shares": 60000,
+        "weight": 0.36
+      },
+      {
+        "code": "6515",
+        "name": "穎崴科技",
+        "shares": 174000,
+        "weight": 0.36
+      },
+      {
+        "code": "2884",
+        "name": "玉山金融控股",
+        "shares": 17036000,
+        "weight": 0.34
+      },
+      {
+        "code": "3491",
+        "name": "昇達科技",
+        "shares": 330000,
+        "weight": 0.31
+      },
+      {
+        "code": "8358",
+        "name": "金居開發",
+        "shares": 1753000,
+        "weight": 0.31
+      },
+      {
+        "code": "2382",
+        "name": "廣達電腦",
+        "shares": 2054000,
+        "weight": 0.29
+      },
+      {
+        "code": "2317",
+        "name": "鴻海精密工業",
+        "shares": 2345000,
+        "weight": 0.28
+      },
+      {
+        "code": "2890",
+        "name": "永豐金融控股",
+        "shares": 10300000,
+        "weight": 0.21
+      },
+      {
+        "code": "6285",
+        "name": "啟碁科技",
+        "shares": 1825000,
+        "weight": 0.21
+      },
+      {
+        "code": "1727",
+        "name": "臺灣中華化學工業",
+        "shares": 1350000,
+        "weight": 0.05
+      },
+      {
+        "code": "8150",
+        "name": "南茂科技",
+        "shares": 1251000,
+        "weight": 0.05
+      },
+      {
+        "code": "2395",
+        "name": "研華",
+        "shares": 121000,
+        "weight": 0.04
+      },
+      {
+        "code": "4770",
+        "name": "上品綜合工業股份有限公司",
+        "shares": 270000,
+        "weight": 0.04
+      }
+    ],
+    "futures": [
+      {
+        "code": "TX",
+        "name": "臺股期貨",
+        "quantity": 5330.0,
+        "reportedWeight": 23.12
+      },
+      {
+        "code": "TX",
+        "name": "臺股期貨",
+        "quantity": 120.0,
+        "reportedWeight": 0.52
+      }
+    ],
+    "options": [
+      {
+        "code": "TX2",
+        "name": "臺指選擇權第二週週三到期契約",
+        "quantity": -6600.0,
+        "reportedWeight": -4.89
+      },
+      {
+        "code": "TXU",
+        "name": "臺指選擇權第一週週五到期契約",
+        "quantity": -20200.0,
+        "reportedWeight": -16.17
+      }
+    ],
+    "nav": 7.22,
+    "fundAssets": 193744065443.0,
+    "units": 26839562000.0,
+    "source": "中國信託投信 ETF 投資組合 API",
+    "sourceUrl": "https://www.ctbcinvestments.com/Etf/00682450/Info",
+    "unknownGroups": [
+      "MARGIN",
+      "CASH"
+    ]
+  },
+  "previous": {
     "date": "2026-12-02",
     "stocks": [
       {
@@ -374,411 +752,28 @@
       "CASH"
     ]
   },
-  "previous": {
-    "date": "2026-12-01",
-    "stocks": [
-      {
-        "code": "2330",
-        "name": "台灣積體電路製造",
-        "shares": 7804000,
-        "weight": 9.36
-      },
-      {
-        "code": "2383",
-        "name": "台光電子材料",
-        "shares": 3230000,
-        "weight": 7.04
-      },
-      {
-        "code": "2454",
-        "name": "聯發科技",
-        "shares": 3213000,
-        "weight": 7.02
-      },
-      {
-        "code": "3017",
-        "name": "奇鋐科技",
-        "shares": 3627000,
-        "weight": 5.52
-      },
-      {
-        "code": "3037",
-        "name": "欣興電子",
-        "shares": 11415000,
-        "weight": 4.68
-      },
-      {
-        "code": "3653",
-        "name": "健策精密工業",
-        "shares": 1557000,
-        "weight": 4.34
-      },
-      {
-        "code": "6223",
-        "name": "旺矽科技",
-        "shares": 1371000,
-        "weight": 3.42
-      },
-      {
-        "code": "2345",
-        "name": "智邦科技",
-        "shares": 3617000,
-        "weight": 3.13
-      },
-      {
-        "code": "3711",
-        "name": "日月光投資控股",
-        "shares": 9837000,
-        "weight": 2.95
-      },
-      {
-        "code": "1303",
-        "name": "南亞塑膠工業",
-        "shares": 20328000,
-        "weight": 2.85
-      },
-      {
-        "code": "2368",
-        "name": "金像電子",
-        "shares": 5013000,
-        "weight": 2.6
-      },
-      {
-        "code": "3665",
-        "name": "貿聯控股",
-        "shares": 2455800,
-        "weight": 2.35
-      },
-      {
-        "code": "2308",
-        "name": "台達電子工業",
-        "shares": 3823000,
-        "weight": 2.34
-      },
-      {
-        "code": "2059",
-        "name": "川湖科技",
-        "shares": 425000,
-        "weight": 1.75
-      },
-      {
-        "code": "3443",
-        "name": "創意電子",
-        "shares": 504000,
-        "weight": 1.63
-      },
-      {
-        "code": "8046",
-        "name": "南亞電路板",
-        "shares": 3676000,
-        "weight": 1.53
-      },
-      {
-        "code": "2303",
-        "name": "聯華電子",
-        "shares": 26068000,
-        "weight": 1.3
-      },
-      {
-        "code": "6669",
-        "name": "緯穎科技服務",
-        "shares": 1371711,
-        "weight": 1.2
-      },
-      {
-        "code": "6274",
-        "name": "台燿科技",
-        "shares": 2752000,
-        "weight": 1.19
-      },
-      {
-        "code": "4958",
-        "name": "臻鼎科技控股",
-        "shares": 5179000,
-        "weight": 1.11
-      },
-      {
-        "code": "3008",
-        "name": "大立光電",
-        "shares": 425000,
-        "weight": 1.06
-      },
-      {
-        "code": "3189",
-        "name": "景碩科技",
-        "shares": 3276000,
-        "weight": 1.04
-      },
-      {
-        "code": "2882",
-        "name": "國泰金融控股",
-        "shares": 16906000,
-        "weight": 0.92
-      },
-      {
-        "code": "6805",
-        "name": "富世達股份有限公司",
-        "shares": 786000,
-        "weight": 0.8
-      },
-      {
-        "code": "3661",
-        "name": "世芯電子",
-        "shares": 320000,
-        "weight": 0.71
-      },
-      {
-        "code": "1326",
-        "name": "台灣化學纖維",
-        "shares": 18900000,
-        "weight": 0.67
-      },
-      {
-        "code": "6446",
-        "name": "藥華醫藥",
-        "shares": 1016000,
-        "weight": 0.67
-      },
-      {
-        "code": "2886",
-        "name": "兆豐金融控股",
-        "shares": 23630000,
-        "weight": 0.62
-      },
-      {
-        "code": "4938",
-        "name": "和碩聯合科技",
-        "shares": 13800000,
-        "weight": 0.62
-      },
-      {
-        "code": "8996",
-        "name": "高力熱處理工業",
-        "shares": 1052000,
-        "weight": 0.61
-      },
-      {
-        "code": "1815",
-        "name": "富喬工業",
-        "shares": 8920000,
-        "weight": 0.58
-      },
-      {
-        "code": "2885",
-        "name": "元大金融控股",
-        "shares": 16656000,
-        "weight": 0.57
-      },
-      {
-        "code": "1560",
-        "name": "中國砂輪企業",
-        "shares": 1388000,
-        "weight": 0.55
-      },
-      {
-        "code": "2887",
-        "name": "台新新光金融控股股份有限公司",
-        "shares": 28760000,
-        "weight": 0.52
-      },
-      {
-        "code": "3231",
-        "name": "緯創資通",
-        "shares": 5800000,
-        "weight": 0.51
-      },
-      {
-        "code": "6715",
-        "name": "嘉基科技",
-        "shares": 3110000,
-        "weight": 0.51
-      },
-      {
-        "code": "3167",
-        "name": "大量科技",
-        "shares": 1330000,
-        "weight": 0.49
-      },
-      {
-        "code": "2881",
-        "name": "富邦金融控股",
-        "shares": 6200000,
-        "weight": 0.46
-      },
-      {
-        "code": "3105",
-        "name": "穩懋半導體",
-        "shares": 1616000,
-        "weight": 0.46
-      },
-      {
-        "code": "6213",
-        "name": "聯茂電子",
-        "shares": 1821000,
-        "weight": 0.46
-      },
-      {
-        "code": "6510",
-        "name": "中華精測科技",
-        "shares": 275000,
-        "weight": 0.41
-      },
-      {
-        "code": "2884",
-        "name": "玉山金融控股",
-        "shares": 17036000,
-        "weight": 0.35
-      },
-      {
-        "code": "2382",
-        "name": "廣達電腦",
-        "shares": 2054000,
-        "weight": 0.3
-      },
-      {
-        "code": "3491",
-        "name": "昇達科技",
-        "shares": 330000,
-        "weight": 0.3
-      },
-      {
-        "code": "2317",
-        "name": "鴻海精密工業",
-        "shares": 2345000,
-        "weight": 0.28
-      },
-      {
-        "code": "1519",
-        "name": "華城電機",
-        "shares": 750000,
-        "weight": 0.22
-      },
-      {
-        "code": "2890",
-        "name": "永豐金融控股",
-        "shares": 10300000,
-        "weight": 0.2
-      },
-      {
-        "code": "3264",
-        "name": "欣銓科技",
-        "shares": 2181000,
-        "weight": 0.2
-      },
-      {
-        "code": "6285",
-        "name": "啟碁科技",
-        "shares": 1825000,
-        "weight": 0.2
-      },
-      {
-        "code": "8358",
-        "name": "金居開發",
-        "shares": 955000,
-        "weight": 0.16
-      },
-      {
-        "code": "1727",
-        "name": "臺灣中華化學工業",
-        "shares": 1350000,
-        "weight": 0.05
-      },
-      {
-        "code": "8150",
-        "name": "南茂科技",
-        "shares": 1251000,
-        "weight": 0.05
-      },
-      {
-        "code": "2395",
-        "name": "研華",
-        "shares": 121000,
-        "weight": 0.04
-      },
-      {
-        "code": "4770",
-        "name": "上品綜合工業股份有限公司",
-        "shares": 270000,
-        "weight": 0.04
-      },
-      {
-        "code": "6515",
-        "name": "穎崴科技",
-        "shares": 14000,
-        "weight": 0.03
-      }
-    ],
-    "futures": [
-      {
-        "code": "TX",
-        "name": "臺股期貨",
-        "quantity": 5230.0,
-        "reportedWeight": 22.82
-      },
-      {
-        "code": "TX",
-        "name": "臺股期貨",
-        "quantity": 120.0,
-        "reportedWeight": 0.52
-      }
-    ],
-    "options": [
-      {
-        "code": "TXU",
-        "name": "臺指選擇權第一週週五到期契約",
-        "quantity": -7200.0,
-        "reportedWeight": -6.5
-      },
-      {
-        "code": "TX1",
-        "name": "臺指選擇權第一週週三到期契約",
-        "quantity": -17720.0,
-        "reportedWeight": -17.72
-      }
-    ],
-    "nav": 7.18,
-    "fundAssets": 190407299734.0,
-    "units": 26503062000.0,
-    "source": "中國信託投信 ETF 投資組合 API",
-    "sourceUrl": "https://www.ctbcinvestments.com/Etf/00682450/Info",
-    "unknownGroups": [
-      "MARGIN",
-      "CASH"
-    ]
-  },
   "changes": [
     {
       "code": "3037",
       "name": "欣興電子",
       "type": "decrease",
-      "previousShares": 11415000,
-      "shares": 9415000,
-      "sharesDelta": -2000000,
-      "previousWeight": 4.68,
-      "weight": 3.87,
-      "weightDeltaPp": -0.81
+      "previousShares": 9415000,
+      "shares": 7215000,
+      "sharesDelta": -2200000,
+      "previousWeight": 3.87,
+      "weight": 3.08,
+      "weightDeltaPp": -0.79
     },
     {
       "code": "8046",
       "name": "南亞電路板",
       "type": "decrease",
-      "previousShares": 3676000,
-      "shares": 2676000,
-      "sharesDelta": -1000000,
-      "previousWeight": 1.53,
-      "weight": 1.06,
-      "weightDeltaPp": -0.47
-    },
-    {
-      "code": "3443",
-      "name": "創意電子",
-      "type": "increase",
-      "previousShares": 504000,
-      "shares": 604000,
-      "sharesDelta": 100000,
-      "previousWeight": 1.63,
-      "weight": 2.09,
-      "weightDeltaPp": 0.46
+      "previousShares": 2676000,
+      "shares": 1300000,
+      "sharesDelta": -1376000,
+      "previousWeight": 1.06,
+      "weight": 0.53,
+      "weightDeltaPp": -0.53
     },
     {
       "code": "2330",
@@ -787,53 +782,64 @@
       "previousShares": 7804000,
       "shares": 7804000,
       "sharesDelta": 0,
-      "previousWeight": 9.36,
-      "weight": 9.81,
-      "weightDeltaPp": 0.45
+      "previousWeight": 9.81,
+      "weight": 9.3,
+      "weightDeltaPp": -0.51
     },
     {
       "code": "6274",
       "name": "台燿科技",
       "type": "decrease",
-      "previousShares": 2752000,
-      "shares": 1952000,
-      "sharesDelta": -800000,
-      "previousWeight": 1.19,
-      "weight": 0.83,
-      "weightDeltaPp": -0.36
+      "previousShares": 1952000,
+      "shares": 852000,
+      "sharesDelta": -1100000,
+      "previousWeight": 0.83,
+      "weight": 0.38,
+      "weightDeltaPp": -0.45
     },
     {
-      "code": "3189",
-      "name": "景碩科技",
-      "type": "decrease",
-      "previousShares": 3276000,
-      "shares": 2276000,
-      "sharesDelta": -1000000,
-      "previousWeight": 1.04,
-      "weight": 0.71,
-      "weightDeltaPp": -0.33
+      "code": "3105",
+      "name": "穩懋半導體",
+      "type": "increase",
+      "previousShares": 1616000,
+      "shares": 2766000,
+      "sharesDelta": 1150000,
+      "previousWeight": 0.49,
+      "weight": 0.87,
+      "weightDeltaPp": 0.38
     },
     {
       "code": "3017",
       "name": "奇鋐科技",
       "type": "increase",
-      "previousShares": 3627000,
-      "shares": 3807000,
-      "sharesDelta": 180000,
-      "previousWeight": 5.52,
-      "weight": 5.83,
-      "weightDeltaPp": 0.31
+      "previousShares": 3807000,
+      "shares": 3942000,
+      "sharesDelta": 135000,
+      "previousWeight": 5.83,
+      "weight": 6.2,
+      "weightDeltaPp": 0.37
     },
     {
-      "code": "6515",
-      "name": "穎崴科技",
-      "type": "increase",
-      "previousShares": 14000,
-      "shares": 174000,
-      "sharesDelta": 160000,
-      "previousWeight": 0.03,
-      "weight": 0.34,
-      "weightDeltaPp": 0.31
+      "code": "5274",
+      "name": "信驊科技",
+      "type": "new",
+      "previousShares": 0,
+      "shares": 60000,
+      "sharesDelta": 60000,
+      "previousWeight": 0,
+      "weight": 0.36,
+      "weightDeltaPp": 0.36
+    },
+    {
+      "code": "3189",
+      "name": "景碩科技",
+      "type": "decrease",
+      "previousShares": 2276000,
+      "shares": 1136000,
+      "sharesDelta": -1140000,
+      "previousWeight": 0.71,
+      "weight": 0.36,
+      "weightDeltaPp": -0.35
     },
     {
       "code": "2383",
@@ -842,262 +848,75 @@
       "previousShares": 3230000,
       "shares": 3230000,
       "sharesDelta": 0,
-      "previousWeight": 7.04,
-      "weight": 7.31,
+      "previousWeight": 7.31,
+      "weight": 7.66,
+      "weightDeltaPp": 0.35
+    },
+    {
+      "code": "3711",
+      "name": "日月光投資控股",
+      "type": "increase",
+      "previousShares": 9837000,
+      "shares": 10787000,
+      "sharesDelta": 950000,
+      "previousWeight": 3.0,
+      "weight": 3.27,
       "weightDeltaPp": 0.27
     },
     {
-      "code": "3264",
-      "name": "欣銓科技",
+      "code": "3443",
+      "name": "創意電子",
       "type": "increase",
-      "previousShares": 2181000,
-      "shares": 4181000,
-      "sharesDelta": 2000000,
-      "previousWeight": 0.2,
-      "weight": 0.4,
-      "weightDeltaPp": 0.2
-    },
-    {
-      "code": "1560",
-      "name": "中國砂輪企業",
-      "type": "increase",
-      "previousShares": 1388000,
-      "shares": 1888000,
-      "sharesDelta": 500000,
-      "previousWeight": 0.55,
-      "weight": 0.74,
-      "weightDeltaPp": 0.19
+      "previousShares": 604000,
+      "shares": 684000,
+      "sharesDelta": 80000,
+      "previousWeight": 2.09,
+      "weight": 2.34,
+      "weightDeltaPp": 0.25
     },
     {
       "code": "6223",
       "name": "旺矽科技",
       "type": "increase",
-      "previousShares": 1371000,
-      "shares": 1451000,
-      "sharesDelta": 80000,
-      "previousWeight": 3.42,
-      "weight": 3.61,
-      "weightDeltaPp": 0.19
+      "previousShares": 1451000,
+      "shares": 1460000,
+      "sharesDelta": 9000,
+      "previousWeight": 3.61,
+      "weight": 3.81,
+      "weightDeltaPp": 0.2
     },
     {
-      "code": "2454",
-      "name": "聯發科技",
-      "type": "weight_only",
-      "previousShares": 3213000,
-      "shares": 3213000,
-      "sharesDelta": 0,
-      "previousWeight": 7.02,
-      "weight": 6.83,
-      "weightDeltaPp": -0.19
+      "code": "3264",
+      "name": "欣銓科技",
+      "type": "increase",
+      "previousShares": 4181000,
+      "shares": 6181000,
+      "sharesDelta": 2000000,
+      "previousWeight": 0.4,
+      "weight": 0.58,
+      "weightDeltaPp": 0.18
+    },
+    {
+      "code": "1815",
+      "name": "富喬工業",
+      "type": "increase",
+      "previousShares": 8920000,
+      "shares": 11000000,
+      "sharesDelta": 2080000,
+      "previousWeight": 0.58,
+      "weight": 0.75,
+      "weightDeltaPp": 0.17
     },
     {
       "code": "1519",
       "name": "華城電機",
       "type": "increase",
-      "previousShares": 750000,
-      "shares": 1220000,
-      "sharesDelta": 470000,
-      "previousWeight": 0.22,
-      "weight": 0.35,
-      "weightDeltaPp": 0.13
-    },
-    {
-      "code": "8358",
-      "name": "金居開發",
-      "type": "increase",
-      "previousShares": 955000,
-      "shares": 1555000,
-      "sharesDelta": 600000,
-      "previousWeight": 0.16,
-      "weight": 0.26,
-      "weightDeltaPp": 0.1
-    },
-    {
-      "code": "2059",
-      "name": "川湖科技",
-      "type": "weight_only",
-      "previousShares": 425000,
-      "shares": 425000,
-      "sharesDelta": 0,
-      "previousWeight": 1.75,
-      "weight": 1.65,
-      "weightDeltaPp": -0.1
-    },
-    {
-      "code": "2368",
-      "name": "金像電子",
-      "type": "weight_only",
-      "previousShares": 5013000,
-      "shares": 5013000,
-      "sharesDelta": 0,
-      "previousWeight": 2.6,
-      "weight": 2.5,
-      "weightDeltaPp": -0.1
-    },
-    {
-      "code": "3665",
-      "name": "貿聯控股",
-      "type": "weight_only",
-      "previousShares": 2455800,
-      "shares": 2455800,
-      "sharesDelta": 0,
-      "previousWeight": 2.35,
-      "weight": 2.25,
-      "weightDeltaPp": -0.1
-    },
-    {
-      "code": "8996",
-      "name": "高力熱處理工業",
-      "type": "weight_only",
-      "previousShares": 1052000,
-      "shares": 1052000,
-      "sharesDelta": 0,
-      "previousWeight": 0.61,
-      "weight": 0.7,
-      "weightDeltaPp": 0.09
-    },
-    {
-      "code": "3008",
-      "name": "大立光電",
-      "type": "weight_only",
-      "previousShares": 425000,
-      "shares": 425000,
-      "sharesDelta": 0,
-      "previousWeight": 1.06,
-      "weight": 1.01,
-      "weightDeltaPp": -0.05
-    },
-    {
-      "code": "3711",
-      "name": "日月光投資控股",
-      "type": "weight_only",
-      "previousShares": 9837000,
-      "shares": 9837000,
-      "sharesDelta": 0,
-      "previousWeight": 2.95,
-      "weight": 3.0,
-      "weightDeltaPp": 0.05
-    },
-    {
-      "code": "6213",
-      "name": "聯茂電子",
-      "type": "weight_only",
-      "previousShares": 1821000,
-      "shares": 1821000,
-      "sharesDelta": 0,
-      "previousWeight": 0.46,
+      "previousShares": 1220000,
+      "shares": 1752000,
+      "sharesDelta": 532000,
+      "previousWeight": 0.35,
       "weight": 0.51,
-      "weightDeltaPp": 0.05
-    },
-    {
-      "code": "1303",
-      "name": "南亞塑膠工業",
-      "type": "increase",
-      "previousShares": 20328000,
-      "shares": 21028000,
-      "sharesDelta": 700000,
-      "previousWeight": 2.85,
-      "weight": 2.89,
-      "weightDeltaPp": 0.04
-    },
-    {
-      "code": "6715",
-      "name": "嘉基科技",
-      "type": "increase",
-      "previousShares": 3110000,
-      "shares": 3230000,
-      "sharesDelta": 120000,
-      "previousWeight": 0.51,
-      "weight": 0.55,
-      "weightDeltaPp": 0.04
-    },
-    {
-      "code": "6669",
-      "name": "緯穎科技服務",
-      "type": "weight_only",
-      "previousShares": 1371711,
-      "shares": 1371711,
-      "sharesDelta": 0,
-      "previousWeight": 1.2,
-      "weight": 1.16,
-      "weightDeltaPp": -0.04
-    },
-    {
-      "code": "3105",
-      "name": "穩懋半導體",
-      "type": "weight_only",
-      "previousShares": 1616000,
-      "shares": 1616000,
-      "sharesDelta": 0,
-      "previousWeight": 0.46,
-      "weight": 0.49,
-      "weightDeltaPp": 0.03
-    },
-    {
-      "code": "3661",
-      "name": "世芯電子",
-      "type": "weight_only",
-      "previousShares": 320000,
-      "shares": 320000,
-      "sharesDelta": 0,
-      "previousWeight": 0.71,
-      "weight": 0.68,
-      "weightDeltaPp": -0.03
-    },
-    {
-      "code": "4958",
-      "name": "臻鼎科技控股",
-      "type": "weight_only",
-      "previousShares": 5179000,
-      "shares": 5179000,
-      "sharesDelta": 0,
-      "previousWeight": 1.11,
-      "weight": 1.14,
-      "weightDeltaPp": 0.03
-    },
-    {
-      "code": "2885",
-      "name": "元大金融控股",
-      "type": "weight_only",
-      "previousShares": 16656000,
-      "shares": 16656000,
-      "sharesDelta": 0,
-      "previousWeight": 0.57,
-      "weight": 0.59,
-      "weightDeltaPp": 0.02
-    },
-    {
-      "code": "6805",
-      "name": "富世達股份有限公司",
-      "type": "weight_only",
-      "previousShares": 786000,
-      "shares": 786000,
-      "sharesDelta": 0,
-      "previousWeight": 0.8,
-      "weight": 0.78,
-      "weightDeltaPp": -0.02
-    },
-    {
-      "code": "1326",
-      "name": "台灣化學纖維",
-      "type": "weight_only",
-      "previousShares": 18900000,
-      "shares": 18900000,
-      "sharesDelta": 0,
-      "previousWeight": 0.67,
-      "weight": 0.66,
-      "weightDeltaPp": -0.01
-    },
-    {
-      "code": "2303",
-      "name": "聯華電子",
-      "type": "weight_only",
-      "previousShares": 26068000,
-      "shares": 26068000,
-      "sharesDelta": 0,
-      "previousWeight": 1.3,
-      "weight": 1.31,
-      "weightDeltaPp": 0.01
+      "weightDeltaPp": 0.16
     },
     {
       "code": "2308",
@@ -1106,9 +925,31 @@
       "previousShares": 3823000,
       "shares": 3823000,
       "sharesDelta": 0,
-      "previousWeight": 2.34,
-      "weight": 2.33,
-      "weightDeltaPp": -0.01
+      "previousWeight": 2.33,
+      "weight": 2.44,
+      "weightDeltaPp": 0.11
+    },
+    {
+      "code": "2454",
+      "name": "聯發科技",
+      "type": "increase",
+      "previousShares": 3213000,
+      "shares": 3263000,
+      "sharesDelta": 50000,
+      "previousWeight": 6.83,
+      "weight": 6.73,
+      "weightDeltaPp": -0.1
+    },
+    {
+      "code": "1303",
+      "name": "南亞塑膠工業",
+      "type": "weight_only",
+      "previousShares": 21028000,
+      "shares": 21028000,
+      "sharesDelta": 0,
+      "previousWeight": 2.89,
+      "weight": 2.98,
+      "weightDeltaPp": 0.09
     },
     {
       "code": "2345",
@@ -1117,9 +958,31 @@
       "previousShares": 3617000,
       "shares": 3617000,
       "sharesDelta": 0,
-      "previousWeight": 3.13,
-      "weight": 3.12,
-      "weightDeltaPp": -0.01
+      "previousWeight": 3.12,
+      "weight": 3.21,
+      "weightDeltaPp": 0.09
+    },
+    {
+      "code": "8996",
+      "name": "高力熱處理工業",
+      "type": "increase",
+      "previousShares": 1052000,
+      "shares": 1109000,
+      "sharesDelta": 57000,
+      "previousWeight": 0.7,
+      "weight": 0.77,
+      "weightDeltaPp": 0.07
+    },
+    {
+      "code": "8358",
+      "name": "金居開發",
+      "type": "increase",
+      "previousShares": 1555000,
+      "shares": 1753000,
+      "sharesDelta": 198000,
+      "previousWeight": 0.26,
+      "weight": 0.31,
+      "weightDeltaPp": 0.05
     },
     {
       "code": "2882",
@@ -1128,20 +991,31 @@
       "previousShares": 16906000,
       "shares": 16906000,
       "sharesDelta": 0,
-      "previousWeight": 0.92,
-      "weight": 0.93,
-      "weightDeltaPp": 0.01
+      "previousWeight": 0.93,
+      "weight": 0.88,
+      "weightDeltaPp": -0.05
     },
     {
-      "code": "2884",
-      "name": "玉山金融控股",
+      "code": "2059",
+      "name": "川湖科技",
       "type": "weight_only",
-      "previousShares": 17036000,
-      "shares": 17036000,
+      "previousShares": 425000,
+      "shares": 425000,
       "sharesDelta": 0,
-      "previousWeight": 0.35,
-      "weight": 0.36,
-      "weightDeltaPp": 0.01
+      "previousWeight": 1.65,
+      "weight": 1.69,
+      "weightDeltaPp": 0.04
+    },
+    {
+      "code": "2303",
+      "name": "聯華電子",
+      "type": "weight_only",
+      "previousShares": 26068000,
+      "shares": 26068000,
+      "sharesDelta": 0,
+      "previousWeight": 1.31,
+      "weight": 1.27,
+      "weightDeltaPp": -0.04
     },
     {
       "code": "2886",
@@ -1150,9 +1024,9 @@
       "previousShares": 23630000,
       "shares": 23630000,
       "sharesDelta": 0,
-      "previousWeight": 0.62,
-      "weight": 0.63,
-      "weightDeltaPp": 0.01
+      "previousWeight": 0.63,
+      "weight": 0.59,
+      "weightDeltaPp": -0.04
     },
     {
       "code": "2887",
@@ -1161,20 +1035,9 @@
       "previousShares": 28760000,
       "shares": 28760000,
       "sharesDelta": 0,
-      "previousWeight": 0.52,
-      "weight": 0.53,
-      "weightDeltaPp": 0.01
-    },
-    {
-      "code": "2890",
-      "name": "永豐金融控股",
-      "type": "weight_only",
-      "previousShares": 10300000,
-      "shares": 10300000,
-      "sharesDelta": 0,
-      "previousWeight": 0.2,
-      "weight": 0.21,
-      "weightDeltaPp": 0.01
+      "previousWeight": 0.53,
+      "weight": 0.5,
+      "weightDeltaPp": -0.03
     },
     {
       "code": "3167",
@@ -1183,9 +1046,64 @@
       "previousShares": 1330000,
       "shares": 1330000,
       "sharesDelta": 0,
-      "previousWeight": 0.49,
-      "weight": 0.48,
-      "weightDeltaPp": -0.01
+      "previousWeight": 0.48,
+      "weight": 0.51,
+      "weightDeltaPp": 0.03
+    },
+    {
+      "code": "1326",
+      "name": "台灣化學纖維",
+      "type": "weight_only",
+      "previousShares": 18900000,
+      "shares": 18900000,
+      "sharesDelta": 0,
+      "previousWeight": 0.66,
+      "weight": 0.64,
+      "weightDeltaPp": -0.02
+    },
+    {
+      "code": "2368",
+      "name": "金像電子",
+      "type": "weight_only",
+      "previousShares": 5013000,
+      "shares": 5013000,
+      "sharesDelta": 0,
+      "previousWeight": 2.5,
+      "weight": 2.48,
+      "weightDeltaPp": -0.02
+    },
+    {
+      "code": "2881",
+      "name": "富邦金融控股",
+      "type": "weight_only",
+      "previousShares": 6200000,
+      "shares": 6200000,
+      "sharesDelta": 0,
+      "previousWeight": 0.46,
+      "weight": 0.44,
+      "weightDeltaPp": -0.02
+    },
+    {
+      "code": "2884",
+      "name": "玉山金融控股",
+      "type": "weight_only",
+      "previousShares": 17036000,
+      "shares": 17036000,
+      "sharesDelta": 0,
+      "previousWeight": 0.36,
+      "weight": 0.34,
+      "weightDeltaPp": -0.02
+    },
+    {
+      "code": "2885",
+      "name": "元大金融控股",
+      "type": "weight_only",
+      "previousShares": 16656000,
+      "shares": 16656000,
+      "sharesDelta": 0,
+      "previousWeight": 0.59,
+      "weight": 0.57,
+      "weightDeltaPp": -0.02
     },
     {
       "code": "3231",
@@ -1194,9 +1112,9 @@
       "previousShares": 5800000,
       "shares": 5800000,
       "sharesDelta": 0,
-      "previousWeight": 0.51,
-      "weight": 0.52,
-      "weightDeltaPp": 0.01
+      "previousWeight": 0.52,
+      "weight": 0.5,
+      "weightDeltaPp": -0.02
     },
     {
       "code": "3491",
@@ -1205,19 +1123,74 @@
       "previousShares": 330000,
       "shares": 330000,
       "sharesDelta": 0,
+      "previousWeight": 0.29,
+      "weight": 0.31,
+      "weightDeltaPp": 0.02
+    },
+    {
+      "code": "3665",
+      "name": "貿聯控股",
+      "type": "weight_only",
+      "previousShares": 2455800,
+      "shares": 2455800,
+      "sharesDelta": 0,
+      "previousWeight": 2.25,
+      "weight": 2.27,
+      "weightDeltaPp": 0.02
+    },
+    {
+      "code": "6213",
+      "name": "聯茂電子",
+      "type": "weight_only",
+      "previousShares": 1821000,
+      "shares": 1821000,
+      "sharesDelta": 0,
+      "previousWeight": 0.51,
+      "weight": 0.53,
+      "weightDeltaPp": 0.02
+    },
+    {
+      "code": "6515",
+      "name": "穎崴科技",
+      "type": "weight_only",
+      "previousShares": 174000,
+      "shares": 174000,
+      "sharesDelta": 0,
+      "previousWeight": 0.34,
+      "weight": 0.36,
+      "weightDeltaPp": 0.02
+    },
+    {
+      "code": "2382",
+      "name": "廣達電腦",
+      "type": "weight_only",
+      "previousShares": 2054000,
+      "shares": 2054000,
+      "sharesDelta": 0,
       "previousWeight": 0.3,
       "weight": 0.29,
       "weightDeltaPp": -0.01
     },
     {
-      "code": "3653",
-      "name": "健策精密工業",
+      "code": "3008",
+      "name": "大立光電",
       "type": "weight_only",
-      "previousShares": 1557000,
-      "shares": 1557000,
+      "previousShares": 425000,
+      "shares": 425000,
       "sharesDelta": 0,
-      "previousWeight": 4.34,
-      "weight": 4.35,
+      "previousWeight": 1.01,
+      "weight": 1.02,
+      "weightDeltaPp": 0.01
+    },
+    {
+      "code": "3661",
+      "name": "世芯電子",
+      "type": "weight_only",
+      "previousShares": 320000,
+      "shares": 320000,
+      "sharesDelta": 0,
+      "previousWeight": 0.68,
+      "weight": 0.69,
       "weightDeltaPp": 0.01
     },
     {
@@ -1227,42 +1200,31 @@
       "previousShares": 13800000,
       "shares": 13800000,
       "sharesDelta": 0,
-      "previousWeight": 0.62,
-      "weight": 0.63,
-      "weightDeltaPp": 0.01
-    },
-    {
-      "code": "6285",
-      "name": "啟碁科技",
-      "type": "weight_only",
-      "previousShares": 1825000,
-      "shares": 1825000,
-      "sharesDelta": 0,
-      "previousWeight": 0.2,
-      "weight": 0.21,
-      "weightDeltaPp": 0.01
-    },
-    {
-      "code": "6446",
-      "name": "藥華醫藥",
-      "type": "weight_only",
-      "previousShares": 1016000,
-      "shares": 1016000,
-      "sharesDelta": 0,
-      "previousWeight": 0.67,
-      "weight": 0.68,
-      "weightDeltaPp": 0.01
-    },
-    {
-      "code": "6510",
-      "name": "中華精測科技",
-      "type": "weight_only",
-      "previousShares": 275000,
-      "shares": 275000,
-      "sharesDelta": 0,
-      "previousWeight": 0.41,
-      "weight": 0.4,
+      "previousWeight": 0.63,
+      "weight": 0.62,
       "weightDeltaPp": -0.01
+    },
+    {
+      "code": "6715",
+      "name": "嘉基科技",
+      "type": "weight_only",
+      "previousShares": 3230000,
+      "shares": 3230000,
+      "sharesDelta": 0,
+      "previousWeight": 0.55,
+      "weight": 0.54,
+      "weightDeltaPp": -0.01
+    },
+    {
+      "code": "6805",
+      "name": "富世達股份有限公司",
+      "type": "weight_only",
+      "previousShares": 786000,
+      "shares": 786000,
+      "sharesDelta": 0,
+      "previousWeight": 0.78,
+      "weight": 0.79,
+      "weightDeltaPp": 0.01
     }
   ],
   "derivativeChanges": {
@@ -1273,53 +1235,43 @@
         "previousQuantity": 120.0,
         "quantity": 120.0,
         "quantityDelta": 0.0,
-        "previousReportedWeight": 0.52,
-        "reportedWeight": 0.54,
-        "weightDeltaPp": 0.02
+        "previousReportedWeight": 0.54,
+        "reportedWeight": 0.52,
+        "weightDeltaPp": -0.02
       }
     ],
     "options": [
       {
-        "code": "TX1",
-        "name": "臺指選擇權第一週週三到期契約",
-        "previousQuantity": -17720.0,
-        "quantity": 0,
-        "quantityDelta": 17720.0,
-        "previousReportedWeight": -17.72,
-        "reportedWeight": null,
-        "weightDeltaPp": null
-      },
-      {
         "code": "TX2",
         "name": "臺指選擇權第二週週三到期契約",
-        "previousQuantity": 0,
+        "previousQuantity": -6600.0,
         "quantity": -6600.0,
-        "quantityDelta": -6600.0,
-        "previousReportedWeight": null,
-        "reportedWeight": -4.05,
-        "weightDeltaPp": null
+        "quantityDelta": 0.0,
+        "previousReportedWeight": -4.05,
+        "reportedWeight": -4.89,
+        "weightDeltaPp": -0.84
       },
       {
         "code": "TXU",
         "name": "臺指選擇權第一週週五到期契約",
-        "previousQuantity": -7200.0,
-        "quantity": -16200.0,
-        "quantityDelta": -9000.0,
-        "previousReportedWeight": -6.5,
-        "reportedWeight": -12.38,
-        "weightDeltaPp": -5.88
+        "previousQuantity": -16200.0,
+        "quantity": -20200.0,
+        "quantityDelta": -4000.0,
+        "previousReportedWeight": -12.38,
+        "reportedWeight": -16.17,
+        "weightDeltaPp": -3.79
       }
     ]
   },
   "metrics": {
-    "premiumPct": null,
-    "adjustedPriceDrawdownPct": 28.701,
-    "priceDate": "2026-12-01",
+    "premiumPct": -0.139,
+    "adjustedPriceDrawdownPct": 27.568,
+    "priceDate": "2026-12-03",
     "dividendLatest": 0.138,
     "dividendPrevious": 0.138,
-    "stockWeightPct": 83.38,
-    "maxSingleStockPct": 9.81,
-    "top10WeightPct": 50.62,
+    "stockWeightPct": 83.62,
+    "maxSingleStockPct": 9.3,
+    "top10WeightPct": 50.59,
     "grossExposurePct": null,
     "optionNotionalPct": null,
     "sectorConcentrationPct": null
