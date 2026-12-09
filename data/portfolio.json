@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "code": "00406A",
-  "checkedAt": "2026-12-08T19:58:44+08:00",
+  "checkedAt": "2026-12-09T08:12:32+08:00",
   "latest": {
     "date": "2026-12-08",
     "stocks": [
@@ -1286,9 +1286,9 @@
     ]
   },
   "metrics": {
-    "premiumPct": null,
-    "adjustedPriceDrawdownPct": 35.002,
-    "priceDate": "2026-12-07",
+    "premiumPct": 0.154,
+    "adjustedPriceDrawdownPct": 34.6,
+    "priceDate": "2026-12-08",
     "dividendLatest": 0.138,
     "dividendPrevious": 0.138,
     "stockWeightPct": 81.16,
