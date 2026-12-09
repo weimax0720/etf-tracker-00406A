@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "code": "00406A",
-  "checkedAt": "2026-12-09T08:12:32+08:00",
+  "checkedAt": "2026-12-09T21:02:29+08:00",
   "latest": {
     "date": "2026-12-08",
     "stocks": [
@@ -1286,9 +1286,9 @@
     ]
   },
   "metrics": {
-    "premiumPct": 0.154,
-    "adjustedPriceDrawdownPct": 34.6,
-    "priceDate": "2026-12-08",
+    "premiumPct": null,
+    "adjustedPriceDrawdownPct": 35.504,
+    "priceDate": "2026-12-09",
     "dividendLatest": 0.138,
     "dividendPrevious": 0.138,
     "stockWeightPct": 81.16,
@@ -1298,7 +1298,9 @@
     "optionNotionalPct": null,
     "sectorConcentrationPct": null
   },
-  "errors": [],
+  "errors": [
+    "官方持股來源暫不可用：HTTPError：HTTP Error 403: Forbidden"
+  ],
   "methodNotes": [
     "股數差分可能包含申購／贖回與價格變動，不代表經理人實際成交",
     "期貨與選擇權列示部位不可直接加權成淨曝險；缺乏契約名目/Delta時顯示待核對",
