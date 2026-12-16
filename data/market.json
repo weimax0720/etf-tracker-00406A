@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "code": "00406A",
-  "checkedAt": "2026-12-16T04:22:52+08:00",
-  "pricesUpdatedAt": "2026-12-16T04:22:52+08:00",
-  "dividendsUpdatedAt": "2026-12-16T04:22:52+08:00",
+  "checkedAt": "2026-12-16T20:29:05+08:00",
+  "pricesUpdatedAt": "2026-12-16T20:29:05+08:00",
+  "dividendsUpdatedAt": "2026-12-16T20:29:05+08:00",
   "prices": [
     {
       "date": "2026-07-01",
@@ -1143,6 +1143,16 @@
       "open": 6.0,
       "max": 6.11,
       "min": 5.89,
+      "stock_id": "00406A"
+    },
+    {
+      "date": "2026-12-16",
+      "close": 6.16,
+      "Trading_Volume": 1474106802.0,
+      "Trading_money": 8638297623.0,
+      "open": 5.9,
+      "max": 6.18,
+      "min": 5.6,
       "stock_id": "00406A"
     }
   ],
