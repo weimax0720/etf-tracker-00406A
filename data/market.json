@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "code": "00406A",
-  "checkedAt": "2026-12-30T04:03:12+08:00",
-  "pricesUpdatedAt": "2026-12-30T04:03:12+08:00",
-  "dividendsUpdatedAt": "2026-12-30T04:03:12+08:00",
+  "checkedAt": "2026-12-30T15:58:38+08:00",
+  "pricesUpdatedAt": "2026-12-30T15:58:38+08:00",
+  "dividendsUpdatedAt": "2026-12-30T15:58:38+08:00",
   "prices": [
     {
       "date": "2026-07-01",
@@ -1234,6 +1234,16 @@
       "max": 6.28,
       "min": 6.07,
       "stock_id": "00406A"
+    },
+    {
+      "date": "2026-12-30",
+      "close": 6.25,
+      "Trading_Volume": 545877225.0,
+      "Trading_money": 3366946161.0,
+      "open": 6.22,
+      "max": 6.25,
+      "min": 6.09,
+      "stock_id": "00406A"
     }
   ],
   "dividends": [
@@ -1275,8 +1285,8 @@
     {
       "exDate": "2027-01-04",
       "payDate": "2027-01-28",
-      "amount": null,
-      "stage": "scheduled",
+      "amount": 0.138,
+      "stage": "confirmed",
       "source": "臺灣證券交易所 ETF e添富"
     }
   ],
