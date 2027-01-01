@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "code": "00406A",
-  "checkedAt": "2027-01-01T16:38:32+08:00",
+  "checkedAt": "2027-01-02T02:22:20+08:00",
   "latest": {
     "date": "2026-12-31",
     "stocks": [
@@ -1255,7 +1255,9 @@
     "optionNotionalPct": null,
     "sectorConcentrationPct": null
   },
-  "errors": [],
+  "errors": [
+    "官方持股來源暫不可用：HTTPError：HTTP Error 503: Service Unavailable"
+  ],
   "methodNotes": [
     "股數差分可能包含申購／贖回與價格變動，不代表經理人實際成交",
     "期貨與選擇權列示部位不可直接加權成淨曝險；缺乏契約名目/Delta時顯示待核對",
